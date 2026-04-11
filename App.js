@@ -1,5 +1,5 @@
 import { StatusBar } from 'expo-status-bar';
-import React, { useState } from 'react';
+import React from 'react';
 import { useCallback, useContext } from 'react';
 import { StyleSheet, Text, FlatList, View, Button} from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';

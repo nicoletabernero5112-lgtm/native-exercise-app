@@ -7,7 +7,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 export const ExerciseContent = React.createContext(
 [{name: "Push Ups", key: "1"},
-  {name: "Sit Ups", key: "2"},]
+  {name: "Dumbbell Curls", key: "2"},]
 )
 
 const Stack = createNativeStackNavigator();

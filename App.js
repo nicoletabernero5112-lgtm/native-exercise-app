@@ -22,7 +22,7 @@ function RepetitionExerciseScreen({ route, navigation }) {
     <View style={styles.container}>
       <Text>{currentExercise.name} : {route.params.count}</Text>
       <Button onPress={gotoExercise} title="Go to Screen"></Button>
-      <Button onPress={() => navigation.navigate("Home")} title="Return Home"></Button>
+      <Button onPress={() => navigation.navigate("Home")} title="Home!"></Button>
       <StatusBar style="auto" />
     </View>
   )
